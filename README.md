@@ -17,7 +17,7 @@ Gerencia necesitaba ver cada mes si los ajustes por bonificación del proveedor 
 - HTML con gráficos en **SVG puro**: abre en cualquier navegador, sin internet ni CDN.
 - Etiquetas de valor siempre visibles y tipografía legible para presentar.
 - Se acompaña de una presentación ejecutiva solo con indicadores (valor año anterior, valor actual y variación).
-- Hallazgo tipo: valor de ajustes creciente con tasa de validación decreciente.
+- Indicadores de tendencia que muestran cómo evolucionan el valor de los ajustes y la tasa de validación mes a mes.
 
 ## Sobre este repositorio
 
